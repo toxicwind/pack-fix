@@ -47,4 +47,4 @@ projects/pack-fix/bin/orphan-sweep.sh   # report-only orphan audit
 
 Every sweep lands evidence in an evidence log (like `orphan-sweep.md`) and dispositions go to fleet. Dead files get deleted deliberately, never silently.
 
-Docs: [Pens-scripts docs](../../docs/) · [master README](../../README.md) · [fleet knowledgebase](../../docs/fleet-knowledgebase.md)
+Docs: [Pens-scripts docs](../../docs/) · [master README](../../README.md) · [fleet knowledgebase](../../control-plane/product/fleet/knowledgebase.md)

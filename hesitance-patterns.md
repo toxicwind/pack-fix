@@ -47,7 +47,7 @@ correct fail-fast, not hedging.
   undecided — nothing invented without him."
 - Why it's hesitance: naming/placement is recoverable and decidable. Doctrine
   says decide, act, let the Architect veto — not park the decision.
-- Fix: recorded. Future briefs must restate "no hedging where action is
+- Fix: recorded. Future briefs must rpens "no hedging where action is
   possible"; the default for judgment calls is propose-and-act, not ask-first.
 
 ## P4 — Block reported instead of worked around
